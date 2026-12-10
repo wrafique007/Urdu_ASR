@@ -1,4 +1,4 @@
-# Whisper Urdu 🎙️🇵🇰
+# Urdu ASR 🎙️🇵🇰
 
 Fine-tuning OpenAI's [Whisper](https://github.com/openai/whisper) speech recognition model on Urdu speech to improve the quality of Urdu transcription.
 
