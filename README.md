@@ -18,7 +18,7 @@ Word Error Rate (WER) on the Common Voice Urdu evaluation split. Lower is better
 
 | Model | Params | WER (before) | WER (after) |
 |---|---|---|---|
-| Whisper small | 244M | 46.34% | **34.69%** |
+| Whisper small | 244M | 46.34% | **28.37%** |
 | Qwen3-ASR 0.6B (fine-tuned) | 0.6B | TBD | TBD |
 | Qwen3-ASR-style (from scratch) | small | — | TBD |
 
